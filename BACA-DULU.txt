@@ -1,0 +1,4 @@
+1. Edit config.js (nama, surat, alasan, playlist, foto).
+2. Lagu: taruh mp3 di folder musik/ (lagu1.mp3, lagu2.mp3, ...).
+3. Foto: taruh di folder foto/ (1.jpg, 2.jpg, 3.jpg).
+4. Deploy: upload isi folder ini ke repo GitHub, lalu di vercel.com pilih Add New > Project > Import. Framework: Other. Klik Deploy.

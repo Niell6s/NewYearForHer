@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Untuk kamu, 2027</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#000}
+iframe{position:fixed;left:50%;top:50%;border:0}</style></head>
+<body><iframe id="f" title="Kejutan" src="app.html"></iframe>
+<script>
+const f = document.getElementById('f');
+function pas() {
+  const W = innerWidth, H = innerHeight, tegak = H > W;
+  const L = tegak ? H : W, T = tegak ? W : H; // sisi panjang dan pendek
+  const s = Math.min(L / 854, T / 480);
+  f.style.width = L / s + 'px'; f.style.height = T / s + 'px';
+  f.style.transform = `translate(-50%,-50%) rotate(${tegak ? 90 : 0}deg) scale(${s})`;
+}
+addEventListener('resize', pas); pas();
+</script></body></html>

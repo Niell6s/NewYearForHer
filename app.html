@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untuk kamu, 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="langit"></canvas>
+<section id="tunggu">
+  <h1 class="hai">heii, <span class="panggil"></span></h1>
+  <p class="sub">akuu adaa surprise buatt kamu</p>
+  <p class="ganti">gasukaa di panggil <span class="panggil"></span>? yaudahh pencett ajaa panggilannya hehe</p>
+  <p id="judul"></p>
+  <button id="amplop" aria-label="Surat">
+    <svg viewBox="0 0 220 150"><rect x="5" y="10" width="210" height="135" rx="8" fill="#ead9bd"/><path d="M5 145L90 75M215 145L130 75" stroke="#c9b08a" fill="none"/><path d="M5 14L110 100 215 14Z" fill="#f4e8d2" stroke="#c9b08a"/>
+    <g stroke="#7d9a73" stroke-width="2" fill="none"><path d="M110 88V35M110 70L88 45M110 65L134 42"/></g><g fill="#c78fb4"><circle cx="110" cy="32" r="7"/><circle cx="86" cy="43" r="6"/><circle cx="136" cy="40" r="6"/></g><circle cx="110" cy="96" r="14" fill="#8e5a86"/></svg>
+    <span id="gembok"></span>
+  </button>
+  <div id="hitung"></div>
+</section>
+<main hidden>
+  <div id="rel">
+    <section><h2>sayangg, inii adaa bouquet buatt orangg palingg spesiall ditahunn baruu inii</h2><svg id="buket" class="buket" viewBox="0 0 400 460"></svg></section>
+    <section><h2>Surat buat kamu</h2><div id="kotakSurat"><div class="kertas" id="isi"></div><button id="bukaSurat" aria-label="Buka surat"></button></div></section>
+    <section><h2>Lagu buat kamu</h2>
+      <div class="kaset"><b>Buat kamu</b><div><i></i><i></i></div></div>
+      <ol class="lagu-list"></ol></section>
+    <section><h2>tau gaa kenapaa akuu sayangg kamuu?</h2><p id="alasan">Tekan hatinya.</p><button id="hati">♥</button></section>
+    <section id="galeri"><h2>Kenangan kita</h2></section>
+    <section><h2>Sudah selama ini kita bareng</h2><p id="hari"></p><p>hari, dan aku masih mau nambah.</p></section>
+    <section><h2>Terbangin harapan 2027</h2><input id="harapan" maxlength="200" placeholder="Tulis harapanmu"><button id="terbang">Terbangkan</button></section>
+    <section><h2>tauu gaa seberapaa besarr cintaa akuu?</h2><p>cobaa pencett buminyaa</p><button id="bumi" aria-label="Bumi">🌍</button></section>
+    <section><h2 id="tanya"></h2><div><button id="ya">mauu</button> <button id="tidak">gamauu</button></div></section>
+  </div>
+  <button class="panah" id="kiri" aria-label="Sebelumnya">‹</button>
+  <button class="panah" id="kanan" aria-label="Berikutnya">›</button>
+  <button id="love" aria-label="Playlist dan buket"><i>♥</i><span>cobaa pencett inii</span></button>
+  <aside id="panel">
+    <h3>Buket kecil buat kamu</h3><svg id="buket2" class="buket" viewBox="0 0 400 460"></svg>
+    <h3 id="lagu">Belum ada lagu</h3>
+    <input id="maju" type="range" min="0" max="100" value="0" aria-label="Posisi lagu"><div class="kontrol"><button id="prev" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button><button id="play" aria-label="Putar atau jeda"><svg class="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="i-jeda" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button><button id="next" aria-label="Berikutnya"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5l11 7-11 7z"/></svg></button></div>
+    <ol class="lagu-list"></ol>
+  </aside>
+</main>
+<div id="ramai"></div>
+<audio id="audio"></audio>
+<script src="config.js"></script><script src="sfx.js"></script><script src="bunga.js"></script><script src="script.js"></script><script src="cerita.js"></script><script src="akhir.js"></script>
+</body>
+</html>
