@@ -17,8 +17,8 @@ const CONFIG = {
   target: "2027-01-01T00:00:00",
   // taruh file mp3 di folder /musik, lalu tulis di sini
   playlist: [
-    { judul: "Lagu kita 1", file: "musik/lagu1.mp3" },
-    { judul: "Lagu kita 2", file: "musik/lagu2.mp3" },
+    { judul: "Lesung Pipi - Raim Laode", file: "musik/lagu1.mp3" },
+    { judul: "Jatuh Suka - Tulus", file: "musik/lagu2.mp3" },
   ],
   // taruh foto di folder /foto
   foto: [
